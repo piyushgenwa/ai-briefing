@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Frontier Briefing</title>
+    <link>https://piyushgenwa.github.io/ai-briefing/</link>
+    <atom:link href="https://piyushgenwa.github.io/ai-briefing/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A weekly, personal briefing on what moved at the AI frontier, narrated in Piyush's own (cloned) voice. AI-generated from primary sources.</description>
+    <language>en</language>
+    <itunes:author>Piyush Genwa</itunes:author>
+    <itunes:image href="https://piyushgenwa.github.io/ai-briefing/cover.png"/>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Pilot, Sunday 20 December 2026: Agents are getting cheaper, faster, and harder to stop</title>
+      <description>Here&#x27;s what moved at the AI frontier this week. The theme fits Elad Gil&#x27;s new essay almost too well: capability keeps compounding, while the tools to control agents, pay agents and measure agents are scrambling to catch up. Six stories, about eight minutes, and after each one, what it means for me.
+
+In this episode:
+1. Anthropic tells builders to delete the scaffolding around their agents
+2. OpenAI ships GPT-6.3 Astra, which works for more than a day on one problem
+3. Agent governance turns into a product category
+4. Agentic commerce gets its plumbing: payments, replays and WebMCP
+5. Google DeepMind&#x27;s Gemini Decision 2: a model that decides instead of writing
+6. Evaluation is becoming an institution
+
+PDF with all sources: https://piyushgenwa.github.io/ai-briefing/episodes/2026-12-20.pdf
+
+Sources:
+- InfoQ: Anthropic urges developers to strip outdated structure from agent harnesses: https://infoq.com/news/2026/12/anthropic-agent-harnesses
+- The New Stack: Anthropic cut over 80% of Claude Code&#x27;s system prompt: https://thenewstack.io/anthropic-claude-harness-audit/
+- Khaleej Times: OpenAI unveils GPT-6.3 Astra: https://www.khaleejtimes.com/tech/openai-unveils-new-chatgpt-model-chatgpt-astra
+- Opal Security launches Runtime Agent Steering: https://letsdatascience.com/news/opal-security-launches-runtime-agent-steering-to-pause-and-r-14170495
+- Netwrix extends 1Secure to discover and map AI agents: https://letsdatascience.com/news/netwrix-extends-1secure-to-discover-and-map-ai-agents-cba71e40
+- Practical Ecommerce: New ecommerce tools, December 16, 2026: https://www.practicalecommerce.com/new-ecommerce-tools-december-16-2026
+- Bloomberg: Google launches Gemini AI agent: https://news.bgov.com/artificial-intelligence/google-launches-gemini-ai-agent-to-compete-with-meta-openai
+- Google DeepMind releases Gemini Decision 2: https://letsdatascience.com/news/google-deepmind-releases-gemini-decision-2-decision-model-85d311d2
+- OpenTools: Anthropic&#x27;s seven principles for independent evaluators: https://opentools.ai/news/claude-for-word-outlook-powerpoint-update-redlining-decks-microsoft-365-guide</description>
+      <enclosure url="https://piyushgenwa.github.io/ai-briefing/episodes/2026-12-20.mp3" length="7980936" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-frontier-briefing-2026-12-20</guid>
+      <pubDate>Mon, 21 Dec 2026 03:29:33 +0000</pubDate>
+      <itunes:duration>00:08:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://piyushgenwa.github.io/ai-briefing/</link>
+    </item>
+  </channel>
+</rss>

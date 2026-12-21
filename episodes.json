@@ -1,0 +1,59 @@
+[
+ {
+  "date": "2026-12-20",
+  "title": "Agents are getting cheaper, faster, and harder to stop",
+  "edition": "Pilot, Sunday 20 December 2026",
+  "intro": "Here's what moved at the AI frontier this week. The theme fits Elad Gil's new essay almost too well: capability keeps compounding, while the tools to control agents, pay agents and measure agents are scrambling to catch up. Six stories, about eight minutes, and after each one, what it means for me.",
+  "headlines": [
+   "Anthropic tells builders to delete the scaffolding around their agents",
+   "OpenAI ships GPT-6.3 Astra, which works for more than a day on one problem",
+   "Agent governance turns into a product category",
+   "Agentic commerce gets its plumbing: payments, replays and WebMCP",
+   "Google DeepMind's Gemini Decision 2: a model that decides instead of writing",
+   "Evaluation is becoming an institution"
+  ],
+  "links": [
+   {
+    "title": "InfoQ: Anthropic urges developers to strip outdated structure from agent harnesses",
+    "url": "https://infoq.com/news/2026/12/anthropic-agent-harnesses"
+   },
+   {
+    "title": "The New Stack: Anthropic cut over 80% of Claude Code's system prompt",
+    "url": "https://thenewstack.io/anthropic-claude-harness-audit/"
+   },
+   {
+    "title": "Khaleej Times: OpenAI unveils GPT-6.3 Astra",
+    "url": "https://www.khaleejtimes.com/tech/openai-unveils-new-chatgpt-model-chatgpt-astra"
+   },
+   {
+    "title": "Opal Security launches Runtime Agent Steering",
+    "url": "https://letsdatascience.com/news/opal-security-launches-runtime-agent-steering-to-pause-and-r-14170495"
+   },
+   {
+    "title": "Netwrix extends 1Secure to discover and map AI agents",
+    "url": "https://letsdatascience.com/news/netwrix-extends-1secure-to-discover-and-map-ai-agents-cba71e40"
+   },
+   {
+    "title": "Practical Ecommerce: New ecommerce tools, December 16, 2026",
+    "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-16-2026"
+   },
+   {
+    "title": "Bloomberg: Google launches Gemini AI agent",
+    "url": "https://news.bgov.com/artificial-intelligence/google-launches-gemini-ai-agent-to-compete-with-meta-openai"
+   },
+   {
+    "title": "Google DeepMind releases Gemini Decision 2",
+    "url": "https://letsdatascience.com/news/google-deepmind-releases-gemini-decision-2-decision-model-85d311d2"
+   },
+   {
+    "title": "OpenTools: Anthropic's seven principles for independent evaluators",
+    "url": "https://opentools.ai/news/claude-for-word-outlook-powerpoint-update-redlining-decks-microsoft-365-guide"
+   }
+  ],
+  "mp3": "episodes/2026-12-20.mp3",
+  "pdf": "episodes/2026-12-20.pdf",
+  "bytes": 7980936,
+  "secs": 495,
+  "pub": "Mon, 21 Dec 2026 03:29:33 +0000"
+ }
+]

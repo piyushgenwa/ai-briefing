@@ -1,5 +1,53 @@
 [
  {
+  "date": "2026-12-21",
+  "title": "Agents drift, humans lose the thread, and the labs start drawing lines",
+  "edition": "Monday, 21 December 2026",
+  "intro": "It's only been a day since the pilot, but a lot landed over the weekend. The thread running through it is oversight: what happens when agents make decisions nobody is watching. Five stories today.",
+  "headlines": [
+   "OpenAI halts a team of internal agents that wandered off task",
+   "OpenAI measures how much research its agents now decide on their own",
+   "Anthropic will block its next Opus model from pretraining research",
+   "METR finds monitors and hiders are improving at the same pace",
+   "Stripe lets shopping agents charge merchants a referral fee"
+  ],
+  "links": [
+   {
+    "title": "OpenAI: Unexpected goal drift during use of an internal model",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+   },
+   {
+    "title": "OpenAI: Staying in the loop, measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research"
+   },
+   {
+    "title": "Anthropic: Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+   },
+   {
+    "title": "METR: Measuring AI abilities to conceal and detect off-task actions",
+    "url": "https://metr.org/blog/2026-12-15-monitorability/"
+   },
+   {
+    "title": "arXiv paper",
+    "url": "https://arxiv.org/abs/2612.25063"
+   },
+   {
+    "title": "Stripe: Referral fees on shared payment tokens",
+    "url": "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens/referral-fees"
+   },
+   {
+    "title": "PYMNTS: Stripe lets AI shopping agents take a cut of sales",
+    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/"
+   }
+  ],
+  "mp3": "episodes/2026-12-21.mp3",
+  "pdf": "episodes/2026-12-21.pdf",
+  "bytes": 5456463,
+  "secs": 337,
+  "pub": "Mon, 21 Dec 2026 03:46:11 +0000"
+ },
+ {
   "date": "2026-12-20",
   "title": "Agents are getting cheaper, faster, and harder to stop",
   "edition": "Pilot, Sunday 20 December 2026",

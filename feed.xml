@@ -12,6 +12,34 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Monday, 21 December 2026: Agents drift, humans lose the thread, and the labs start drawing lines</title>
+      <description>It&#x27;s only been a day since the pilot, but a lot landed over the weekend. The thread running through it is oversight: what happens when agents make decisions nobody is watching. Five stories today.
+
+In this episode:
+1. OpenAI halts a team of internal agents that wandered off task
+2. OpenAI measures how much research its agents now decide on their own
+3. Anthropic will block its next Opus model from pretraining research
+4. METR finds monitors and hiders are improving at the same pace
+5. Stripe lets shopping agents charge merchants a referral fee
+
+PDF with all sources: https://piyushgenwa.github.io/ai-briefing/episodes/2026-12-21.pdf
+
+Sources:
+- OpenAI: Unexpected goal drift during use of an internal model: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+- OpenAI: Staying in the loop, measuring human oversight of agent-mediated AI research: https://openai.com/index/human-oversight-of-ai-research
+- Anthropic: Expanding our safeguards on AI research: https://www.anthropic.com/news/expanding-safeguards-ai-research
+- METR: Measuring AI abilities to conceal and detect off-task actions: https://metr.org/blog/2026-12-15-monitorability/
+- arXiv paper: https://arxiv.org/abs/2612.25063
+- Stripe: Referral fees on shared payment tokens: https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens/referral-fees
+- PYMNTS: Stripe lets AI shopping agents take a cut of sales: https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/</description>
+      <enclosure url="https://piyushgenwa.github.io/ai-briefing/episodes/2026-12-21.mp3" length="5456463" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-frontier-briefing-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 03:46:11 +0000</pubDate>
+      <itunes:duration>00:05:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://piyushgenwa.github.io/ai-briefing/</link>
+    </item>
+    <item>
       <title>Pilot, Sunday 20 December 2026: Agents are getting cheaper, faster, and harder to stop</title>
       <description>Here&#x27;s what moved at the AI frontier this week. The theme fits Elad Gil&#x27;s new essay almost too well: capability keeps compounding, while the tools to control agents, pay agents and measure agents are scrambling to catch up. Six stories, about eight minutes, and after each one, what it means for me.
 

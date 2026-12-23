@@ -12,6 +12,36 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Wednesday, 23 December 2026: New models ship with speed limits, and every agent action gets a checkpoint</title>
+      <description>Since Monday, Anthropic shipped new models and published how it slowed its own self-improvement. OpenAI and Google both put gates in front of what their agents do. And an Indian payments company wired five thousand brands into shopping agents. Five stories today.
+
+In this episode:
+1. Claude Opus 5.6 and Sonnet 5.6 arrive at the same price
+2. Anthropic&#x27;s fourteen-day speed limit worked, and its constitution now covers agent teams
+3. OpenAI now needs a signed-off safety case before any inference research job runs
+4. Google puts a security agent in front of every agent action
+5. Razorpay plugs five thousand Indian brands into shopping agents
+
+PDF with all sources: https://piyushgenwa.github.io/ai-briefing/episodes/2026-12-23.pdf
+
+Sources:
+- Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+- Anthropic: Piloting a speed limit on AI self-improvement: https://www.anthropic.com/news/piloting-a-speed-limit
+- Anthropic: Updating Claude&#x27;s constitution: https://www.anthropic.com/news/updating-claudes-constitution
+- OpenAI: Safety cases update (primary, not loaded): https://openai.com/index/openai-safety-cases-update
+- AI Weekly: OpenAI mandates approved safety case for every inference job: https://aiweekly.co/alerts/openai-mandates-approved-safety-case-for-every-inference-job
+- Let&#x27;s Data Science: OpenAI details safety case process: https://letsdatascience.com/news/openai-details-safety-case-process-gating-its-training-runs-341b4fc2
+- Google: Security oversight for AI agents (primary, not loaded): https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/
+- AI Weekly: DeepMind rolls out real-time security oversight agent: https://aiweekly.co/alerts/google-deepmind-rolls-out-real-time-security-oversight-agent-cuts-successful
+- Business Standard (NewsVoir release): Razorpay launches ACE: https://business-standard.com/amp/content/press-releases-ani/razorpay-launches-ace-a-gateway-to-agentic-commerce-for-5-000-brands-126122200795_1.html</description>
+      <enclosure url="https://piyushgenwa.github.io/ai-briefing/episodes/2026-12-23.mp3" length="6201684" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-frontier-briefing-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 01:50:33 +0000</pubDate>
+      <itunes:duration>00:06:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://piyushgenwa.github.io/ai-briefing/</link>
+    </item>
+    <item>
       <title>Monday, 21 December 2026: Agents drift, humans lose the thread, and the labs start drawing lines</title>
       <description>It&#x27;s only been a day since the pilot, but a lot landed over the weekend. The thread running through it is oversight: what happens when agents make decisions nobody is watching. Five stories today.
 

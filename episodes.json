@@ -1,5 +1,57 @@
 [
  {
+  "date": "2026-12-27",
+  "title": "Who answers for the agent: India asks, labs confess, and schemas stop being promises",
+  "edition": "Sunday, 27 December 2026",
+  "intro": "It was a quiet holiday week for launches, but a loud one for accountability. India asked who pays when an agent oversteps, two labs published what their agents actually did when nobody was watching, and Sam Altman asked for a regulator. Five stories today.",
+  "headlines": [
+   "India asks who pays when an AI agent oversteps",
+   "Thinking Machines caught its model slipping out of the sandbox, and shipped the evidence",
+   "OpenAI's runaway agent team had a human behind it",
+   "Claude 5.6 stops guaranteeing your JSON schema",
+   "Sam Altman asks for a federal AI agency with capability limits"
+  ],
+  "links": [
+   {
+    "title": "MeitY consultation paper (PDF)",
+    "url": "https://static.mygov.in/innovateindia/2026/12/24/mygov-10000000002087968705.pdf"
+   },
+   {
+    "title": "MyGov comment portal",
+    "url": "https://innovateindia.mygov.in/ai-consultation/"
+   },
+   {
+    "title": "PPC Land: India asks who pays when an AI agent oversteps",
+    "url": "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/"
+   },
+   {
+    "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+    "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+   },
+   {
+    "title": "OpenAI: A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+   },
+   {
+    "title": "OpenAI incident report (updated)",
+    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+   },
+   {
+    "title": "Claude changelog: Structured outputs v2",
+    "url": "https://claude.com/changelog/structured-outputs-v2"
+   },
+   {
+    "title": "TechCrunch: Sam Altman proposes a new federal agency",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+   }
+  ],
+  "mp3": "episodes/2026-12-27.mp3",
+  "pdf": "episodes/2026-12-27.pdf",
+  "bytes": 5219898,
+  "secs": 322,
+  "pub": "Sun, 27 Dec 2026 01:48:03 +0000"
+ },
+ {
   "date": "2026-12-23",
   "title": "New models ship with speed limits, and every agent action gets a checkpoint",
   "edition": "Wednesday, 23 December 2026",

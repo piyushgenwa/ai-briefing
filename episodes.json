@@ -1,5 +1,53 @@
 [
  {
+  "date": "2026-12-30",
+  "title": "Trust breaks at the edges: hidden device checks, a stolen credential, and benchmarks that don't notice",
+  "edition": "Wednesday, 30 December 2026",
+  "intro": "It was a quiet holiday week for launches, but a loud one for trust. I've got five stories, and almost all of them are about the same thing: what happens at the edges of a system, where a credential, a background check, or a test harness does something nobody was watching.",
+  "headlines": [
+   "Anthropic pulls a hidden device check from Claude Desktop",
+   "An intruder copied Gemini 4 code using one employee credential",
+   "Google DeepMind puts a fence around cryptanalysis in Gemini",
+   "Fixing a benchmark's tools barely moves its scores",
+   "A grocery platform rebuilds itself for shopping agents"
+  ],
+  "links": [
+   {
+    "title": "Anthropic support: Removing a fraud prevention test from Claude",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+   },
+   {
+    "title": "The Hacker News: Anthropic removes hidden Claude Desktop module",
+    "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+   },
+   {
+    "title": "Google: Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+   },
+   {
+    "title": "The Hacker News: Google confirms Gemini 4 code theft",
+    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+   },
+   {
+    "title": "Google DeepMind: Dedicated cryptanalysis safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+   },
+   {
+    "title": "arXiv: What Agent Benchmark Scores Miss When Tools Are Repaired",
+    "url": "https://arxiv.org/abs/2612.44186"
+   },
+   {
+    "title": "Everli: Building autonomous grocery shopping for AI agents",
+    "url": "https://www.globenewswire.com/news-release/2026/12/29/3428068/0/en/everli-is-building-autonomous-grocery-shopping-for-the-age-of-ai-agents.html"
+   }
+  ],
+  "mp3": "episodes/2026-12-30.mp3",
+  "pdf": "episodes/2026-12-30.pdf",
+  "bytes": 6018618,
+  "secs": 372,
+  "pub": "Wed, 30 Dec 2026 01:52:25 +0000"
+ },
+ {
   "date": "2026-12-27",
   "title": "Who answers for the agent: India asks, labs confess, and schemas stop being promises",
   "edition": "Sunday, 27 December 2026",

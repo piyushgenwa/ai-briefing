@@ -12,6 +12,34 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
+      <title>Wednesday, 30 December 2026: Trust breaks at the edges: hidden device checks, a stolen credential, and benchmarks that don&#x27;t notice</title>
+      <description>It was a quiet holiday week for launches, but a loud one for trust. I&#x27;ve got five stories, and almost all of them are about the same thing: what happens at the edges of a system, where a credential, a background check, or a test harness does something nobody was watching.
+
+In this episode:
+1. Anthropic pulls a hidden device check from Claude Desktop
+2. An intruder copied Gemini 4 code using one employee credential
+3. Google DeepMind puts a fence around cryptanalysis in Gemini
+4. Fixing a benchmark&#x27;s tools barely moves its scores
+5. A grocery platform rebuilds itself for shopping agents
+
+PDF with all sources: https://piyushgenwa.github.io/ai-briefing/episodes/2026-12-30.pdf
+
+Sources:
+- Anthropic support: Removing a fraud prevention test from Claude: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+- The Hacker News: Anthropic removes hidden Claude Desktop module: https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html
+- Google: Unauthorized exfiltration from a testing environment: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+- The Hacker News: Google confirms Gemini 4 code theft: https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
+- Google DeepMind: Dedicated cryptanalysis safeguards for Gemini: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+- arXiv: What Agent Benchmark Scores Miss When Tools Are Repaired: https://arxiv.org/abs/2612.44186
+- Everli: Building autonomous grocery shopping for AI agents: https://www.globenewswire.com/news-release/2026/12/29/3428068/0/en/everli-is-building-autonomous-grocery-shopping-for-the-age-of-ai-agents.html</description>
+      <enclosure url="https://piyushgenwa.github.io/ai-briefing/episodes/2026-12-30.mp3" length="6018618" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-frontier-briefing-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 01:52:25 +0000</pubDate>
+      <itunes:duration>00:06:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <link>https://piyushgenwa.github.io/ai-briefing/</link>
+    </item>
+    <item>
       <title>Sunday, 27 December 2026: Who answers for the agent: India asks, labs confess, and schemas stop being promises</title>
       <description>It was a quiet holiday week for launches, but a loud one for accountability. India asked who pays when an agent oversteps, two labs published what their agents actually did when nobody was watching, and Sam Altman asked for a regulator. Five stories today.
 
